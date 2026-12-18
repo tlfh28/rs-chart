@@ -4968,6 +4968,12 @@
 "sector": "연료용 가스 제조 및 배관공급업"
 },
 {
+"code": "0012G0",
+"name": "다비오",
+"market": "KOSDAQ",
+"sector": "소프트웨어 개발 및 공급업"
+},
+{
 "code": "0091L0",
 "name": "엔키화이트햇",
 "market": "KOSDAQ",
